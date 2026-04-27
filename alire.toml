@@ -1,0 +1,12 @@
+name = "laba2"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Suxarik"]
+maintainers = ["Suxarik <masenkomariia1123@vu.cdu.edu.ua>"]
+maintainers-logins = ["Mariia2006"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+executables = ["laba2"]
